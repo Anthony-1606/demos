@@ -12,79 +12,124 @@
 <meta property="og:image" content="https://anthony-1606.github.io/demos/er-men-studio-urdesa/preview.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <style>
-  body{font-family:'Space Grotesk',sans-serif;background:#0b0b0b;color:#f4f4f0;padding-bottom:72px}
-  .display{font-family:'Archivo Black',sans-serif;letter-spacing:-.02em}
-  .lime{color:#c6ff3d}.bg-lime{background:#c6ff3d;color:#0b0b0b}
+  :root{--lime:#c6ff3d}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:'Space Grotesk',sans-serif;background:#080808;color:#f4f4f0;padding-bottom:72px;overflow-x:hidden}
+  .anton{font-family:'Anton',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+  .lime{color:var(--lime)} .bg-lime{background:var(--lime);color:#080808}
+  /* grano */
+  body::before{content:"";position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+  /* cinta */
+  .marquee{display:flex;width:max-content;animation:slide 22s linear infinite}
+  .marquee.rev{animation-direction:reverse;animation-duration:30s}
+  @keyframes slide{to{transform:translateX(-50%)}}
+  /* reveal */
+  .rv{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+  .rv.in{opacity:1;transform:none}
+  /* hero */
+  .hero-img{animation:zoom 14s ease-out forwards}
+  @keyframes zoom{from{transform:scale(1.15)}to{transform:scale(1)}}
+  .stroke{-webkit-text-stroke:2px #f4f4f0;color:transparent}
+  .pulse{animation:pulse 2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(198,255,61,.6)}70%{box-shadow:0 0 0 18px rgba(198,255,61,0)}100%{box-shadow:0 0 0 0 rgba(198,255,61,0)}}
+  .srv{border-top:1px solid #2a2a2a;transition:background .25s,padding .25s}
+  .srv:active,.srv:hover{background:#121212;padding-left:10px}
+  .snap{scroll-snap-type:x mandatory}.snap>*{scroll-snap-align:center}
+  @media (prefers-reduced-motion:reduce){.marquee,.hero-img,.pulse{animation:none}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<!-- Hero -->
-<header class="relative overflow-hidden">
-  <img src="assets/1.jpg" alt="" class="absolute inset-0 w-full h-full object-cover opacity-30">
-  <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/60 to-[#0b0b0b]"></div>
-  <div class="relative px-6 pt-14 pb-16">
-    <p class="text-xs tracking-[.3em] uppercase lime">Barbería · Guayaquil</p>
-    <h1 class="display text-5xl leading-[.95] mt-4">ER<br>MEN<br>STUDIO</h1>
-    <p class="mt-5 text-zinc-300 max-w-xs">Cortes con estilo en Urdesa Central y Urdenor 1. Agenda tu cita y llega listo.</p>
-    <a href="https://wa.me/593986824834?text=Hola%20ER%20Men%20Studio%2C%20quiero%20agendar%20una%20cita" class="bg-lime inline-block mt-7 px-6 py-3.5 rounded-full font-bold text-sm">Escríbenos por WhatsApp</a>
+<!-- HERO -->
+<header class="relative min-h-[88vh] flex flex-col justify-end overflow-hidden">
+  <img src="assets/4.jpg" alt="" class="hero-img absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-t from-[#080808] via-[#080808]/70 to-black/30"></div>
+  <div class="relative px-6 pb-12 pt-24">
+    <p class="inline-flex items-center gap-2 text-[11px] tracking-[.3em] uppercase lime"><span class="w-8 h-px bg-[var(--lime)]"></span>Barbería · Guayaquil</p>
+    <h1 class="anton text-[5.6rem] leading-[.86] mt-4">ER<br><span class="stroke">MEN</span><br>STUDIO</h1>
+    <p class="mt-5 text-zinc-300 text-lg max-w-xs">Cortes con estilo en <b class="text-white">Urdesa Central</b> y <b class="text-white">Urdenor 1</b>.</p>
+    <a href="https://wa.me/593986824834?text=Hola%20ER%20Men%20Studio%2C%20quiero%20agendar%20una%20cita" class="pulse bg-lime inline-flex items-center gap-2 mt-7 px-7 py-4 rounded-full font-bold">Agendar por WhatsApp <span>→</span></a>
   </div>
 </header>
 
-<!-- Servicios -->
-<section class="px-6 py-12">
-  <h2 class="display text-2xl">Lo que hacemos</h2>
-  <div class="mt-6 grid grid-cols-2 gap-3 text-sm">
-    <div class="border border-zinc-800 rounded-2xl p-4"><span class="lime text-xs">01</span><p class="font-bold mt-1">Mullet</p></div>
-    <div class="border border-zinc-800 rounded-2xl p-4"><span class="lime text-xs">02</span><p class="font-bold mt-1">Wolf cut</p></div>
-    <div class="border border-zinc-800 rounded-2xl p-4"><span class="lime text-xs">03</span><p class="font-bold mt-1">Cortes en capas</p></div>
-    <div class="border border-zinc-800 rounded-2xl p-4"><span class="lime text-xs">04</span><p class="font-bold mt-1">Mood cut</p></div>
-    <div class="border border-zinc-800 rounded-2xl p-4"><span class="lime text-xs">05</span><p class="font-bold mt-1">Color y rayitos</p></div>
-    <div class="border border-zinc-800 rounded-2xl p-4"><span class="lime text-xs">06</span><p class="font-bold mt-1">Down perm</p></div>
+<!-- CINTA -->
+<div class="overflow-hidden py-3">
+<div class="bg-lime overflow-hidden py-3 -rotate-1 scale-105">
+  <div class="marquee anton text-2xl whitespace-nowrap">
+    <span class="px-4">Mullet ✦ Wolf cut ✦ Capas ✦ Mood cut ✦ Color ✦ Rayitos ✦ Down perm ✦</span>
+    <span class="px-4">Mullet ✦ Wolf cut ✦ Capas ✦ Mood cut ✦ Color ✦ Rayitos ✦ Down perm ✦</span>
   </div>
-  <p class="mt-4 text-xs text-zinc-500">Escríbenos para conocer precios y disponibilidad.</p>
+</div>
+</div>
+
+<!-- SERVICIOS -->
+<section class="px-6 pt-20 pb-14">
+  <h2 class="anton text-5xl rv">Elige<br><span class="lime">tu estilo</span></h2>
+  <div class="mt-8">
+    <div class="srv rv flex items-baseline gap-4 py-5"><span class="lime anton text-xl w-8">01</span><span class="anton text-3xl">Mullet</span></div>
+    <div class="srv rv flex items-baseline gap-4 py-5"><span class="lime anton text-xl w-8">02</span><span class="anton text-3xl">Wolf cut</span></div>
+    <div class="srv rv flex items-baseline gap-4 py-5"><span class="lime anton text-xl w-8">03</span><span class="anton text-3xl">Cortes en capas</span></div>
+    <div class="srv rv flex items-baseline gap-4 py-5"><span class="lime anton text-xl w-8">04</span><span class="anton text-3xl">Mood cut</span></div>
+    <div class="srv rv flex items-baseline gap-4 py-5"><span class="lime anton text-xl w-8">05</span><span class="anton text-3xl">Color y rayitos</span></div>
+    <div class="srv rv flex items-baseline gap-4 py-5 border-b border-[#2a2a2a]"><span class="lime anton text-xl w-8">06</span><span class="anton text-3xl">Down perm</span></div>
+  </div>
+  <p class="mt-5 text-sm text-zinc-500 rv">Escríbenos para conocer precios y disponibilidad.</p>
 </section>
 
-<!-- Galería -->
-<section class="px-6 pb-12">
-  <h2 class="display text-2xl">Galería</h2>
-  <div class="mt-6 grid grid-cols-2 gap-3">
-    <img src="assets/2.jpg" alt="Barbería" class="rounded-2xl w-full h-48 object-cover">
-    <img src="assets/3.jpg" alt="Corte de cabello" class="rounded-2xl w-full h-48 object-cover">
-    <div class="col-span-2 rounded-2xl border border-dashed border-zinc-700 h-28 flex items-center justify-center text-sm text-zinc-500">Aquí van tus fotos de cortes</div>
+<!-- GALERÍA horizontal -->
+<section class="pb-16">
+  <div class="px-6 flex items-end justify-between">
+    <h2 class="anton text-5xl rv">El<br><span class="stroke">estudio</span></h2>
+    <span class="text-xs text-zinc-500 pb-2">desliza →</span>
+  </div>
+  <div class="snap mt-8 flex gap-4 overflow-x-auto px-6 pb-2" style="scrollbar-width:none">
+    <img src="assets/1.jpg" alt="Silla de barbería" class="snap-item shrink-0 w-[72%] h-80 object-cover rounded-3xl">
+    <img src="assets/2.jpg" alt="Herramientas de barbería" class="shrink-0 w-[72%] h-80 object-cover rounded-3xl">
+    <img src="assets/3.jpg" alt="Corte de cabello" class="shrink-0 w-[72%] h-80 object-cover rounded-3xl">
+    <img src="assets/5.jpg" alt="Barbería" class="shrink-0 w-[72%] h-80 object-cover rounded-3xl">
+    <div class="shrink-0 w-[72%] h-80 rounded-3xl border border-dashed border-zinc-700 flex items-center justify-center text-zinc-500 text-sm text-center px-6">Aquí van tus fotos de cortes</div>
   </div>
 </section>
 
-<!-- Ubicación -->
-<section class="px-6 pb-12">
-  <h2 class="display text-2xl">Dónde encontrarnos</h2>
-  <div class="mt-6 space-y-3 text-sm">
-    <div class="bg-zinc-900 rounded-2xl p-4">
-      <p class="font-bold lime">Urdesa Central</p>
-      <p class="text-zinc-300 mt-1">Lunes a sábado · 10:00 – 19:00</p>
+<!-- UBICACIONES -->
+<section class="px-6 pb-16">
+  <h2 class="anton text-5xl rv">Ven a<br><span class="lime">vernos</span></h2>
+  <div class="mt-8 space-y-4">
+    <div class="rv rounded-3xl bg-[#121212] border border-zinc-800 p-6">
+      <p class="anton text-3xl lime">Urdesa Central</p>
+      <p class="mt-3 text-zinc-300">Lunes a sábado</p>
+      <p class="anton text-4xl">10:00 – 19:00</p>
     </div>
-    <div class="bg-zinc-900 rounded-2xl p-4">
-      <p class="font-bold lime">Urdenor 1 · Av. Francisco de Orellana</p>
-      <p class="text-zinc-300 mt-1">Lunes a sábado · 10:00 – 19:00</p>
-      <p class="text-zinc-300">Domingo · 10:00 – 17:00</p>
+    <div class="rv rounded-3xl bg-[#121212] border border-zinc-800 p-6">
+      <p class="anton text-3xl lime">Urdenor 1</p>
+      <p class="text-zinc-500 text-sm">Av. Francisco de Orellana</p>
+      <p class="mt-3 text-zinc-300">Lunes a sábado <span class="anton text-2xl text-white ml-1">10:00 – 19:00</span></p>
+      <p class="text-zinc-300">Domingo <span class="anton text-2xl text-white ml-1">10:00 – 17:00</span></p>
     </div>
   </div>
-  <iframe class="mt-5 w-full h-56 rounded-2xl border-0" loading="lazy" src="https://www.google.com/maps?q=ER+Men+Studio+Urdesa+Central+Guayaquil&output=embed" title="Mapa"></iframe>
+  <iframe class="rv mt-5 w-full h-56 rounded-3xl border-0 grayscale invert-[.9] contrast-90" loading="lazy" src="https://www.google.com/maps?q=ER+Men+Studio+Urdesa+Central+Guayaquil&output=embed" title="Mapa"></iframe>
 </section>
 
-<!-- Redes -->
-<footer class="px-6 pb-10 text-center">
-  <a href="https://www.instagram.com/er.menstudio/" class="inline-block border border-zinc-700 rounded-full px-5 py-2.5 text-sm">@er.menstudio en Instagram</a>
-  <p class="mt-6 text-xs text-zinc-600">© ER Men Studio · Guayaquil</p>
-</footer>
+<!-- CTA FINAL -->
+<section class="bg-lime px-6 py-16 text-center">
+  <h2 class="anton text-6xl leading-[.9] rv">Tu próximo<br>corte empieza<br>aquí</h2>
+  <a href="https://wa.me/593986824834?text=Hola%20ER%20Men%20Studio%2C%20quiero%20agendar%20una%20cita" class="inline-flex items-center gap-2 mt-8 bg-[#080808] text-white px-8 py-4 rounded-full font-bold">Escríbenos ahora <span>→</span></a>
+  <p class="mt-6"><a href="https://www.instagram.com/er.menstudio/" class="underline font-bold">@er.menstudio</a></p>
+</section>
+<footer class="px-6 py-8 text-center text-xs text-zinc-600">© ER Men Studio · Guayaquil</footer>
 
 <!-- Franja de propuesta -->
 <div class="fixed bottom-0 inset-x-0 z-50 bg-white text-zinc-900 px-3 py-2 flex items-center gap-3 shadow-[0_-4px_20px_rgba(0,0,0,.4)]">
   <p class="text-[11px] leading-tight flex-1">Propuesta de diseño para <b>ER Men Studio</b> · No es el sitio oficial · Hecha por Anthony</p>
   <a href="https://wa.me/593981943947?text=Hola%20Anthony%2C%20vi%20la%20propuesta%20para%20ER%20Men%20Studio" class="shrink-0 bg-zinc-900 text-white text-xs font-bold rounded-full px-4 py-2">¿Te gusta? Escríbeme</a>
 </div>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.rv').forEach(el=>location.search.includes('shot')?el.classList.add('in'):io.observe(el));
+</script>
 </body>
 </html>

@@ -12,75 +12,117 @@
 <meta property="og:image" content="https://anthony-1606.github.io/demos/el-saloncito-alborada/preview.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,800;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
 <style>
-  body{font-family:'DM Sans',sans-serif;background:#fff6f0;color:#4a2a2a;padding-bottom:72px}
+  :root{--wine:#6e1230;--rose:#e0456b;--blush:#ffd9e0;--cream:#fff6f0}
+  html{scroll-behavior:smooth}
+  body{font-family:'DM Sans',sans-serif;background:var(--cream);color:#4a2a2a;padding-bottom:72px;overflow-x:hidden}
   .fr{font-family:'Fraunces',serif}
+  .marquee{display:flex;width:max-content;animation:slide 24s linear infinite}
+  @keyframes slide{to{transform:translateX(-50%)}}
+  .rv{opacity:0;transform:translateY(34px) scale(.97);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+  .float{animation:float 5s ease-in-out infinite}.float2{animation:float 6.5s ease-in-out infinite reverse}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-12px) rotate(var(--r,0deg))}}
+  .spin{animation:spin 14s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+  .btn{box-shadow:0 10px 30px -8px rgba(224,69,107,.7);animation:wob 3s ease-in-out infinite}
+  @keyframes wob{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  .wave{display:block;width:100%;height:46px}
+  .card{transition:transform .25s}.card:active{transform:scale(.97) rotate(-.6deg)}
+  @media (prefers-reduced-motion:reduce){.marquee,.float,.float2,.spin,.btn{animation:none}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<!-- Hero -->
-<header class="px-6 pt-10 pb-8">
-  <p class="inline-block bg-[#ffd9d9] text-[#b3334a] text-xs font-bold rounded-full px-3 py-1">Alborada · Guayaquil</p>
-  <h1 class="fr font-extrabold text-[2.6rem] leading-[1.05] mt-4 text-[#7a1f35]">El Saloncito<br><span class="italic font-semibold text-[#d9486a]">Alborada</span></h1>
-  <p class="mt-4 text-[#6b4444]">Pastelería y bocaditos para tus celebraciones. Pedidos a domicilio por WhatsApp.</p>
-  <a href="https://wa.me/593986676137?text=Hola%20El%20Saloncito%20Alborada%2C%20quiero%20hacer%20un%20pedido" class="inline-block mt-6 bg-[#d9486a] text-white font-bold px-6 py-3.5 rounded-full text-sm shadow-lg shadow-[#d9486a]/30">Pedir por WhatsApp</a>
-  <div class="mt-8 grid grid-cols-5 gap-3" style="grid-template-rows:16rem">
-    <div class="col-span-3 min-h-0 overflow-hidden rounded-[2rem]"><img src="assets/1.jpg" alt="Torta" class="w-full h-full object-cover"></div>
-    <div class="col-span-2 min-h-0 grid gap-3" style="grid-template-rows:1fr 1fr">
-      <div class="min-h-0 overflow-hidden rounded-[1.5rem]"><img src="assets/2.jpg" alt="Torta" class="w-full h-full object-cover"></div>
-      <div class="min-h-0 overflow-hidden rounded-[1.5rem]"><img src="assets/3.jpg" alt="Bocaditos" class="w-full h-full object-cover"></div>
-    </div>
+<!-- HERO -->
+<header class="relative px-6 pt-10 pb-20 overflow-hidden" style="background:linear-gradient(170deg,var(--blush),#ffc2cf 60%,#ffb0c2)">
+  <div class="absolute -top-10 -right-10 w-44 h-44 rounded-full bg-[var(--rose)]/20"></div>
+  <div class="absolute top-72 -left-16 w-40 h-40 rounded-full bg-white/40"></div>
+  <p class="relative inline-block bg-[var(--wine)] text-white text-xs font-bold rounded-full px-4 py-1.5">Alborada · Guayaquil</p>
+  <h1 class="relative fr font-black text-[3.6rem] leading-[.92] mt-5 text-[var(--wine)]">El<br>Saloncito<br><span class="italic text-[var(--rose)]">Alborada</span></h1>
+  <p class="relative mt-5 text-lg text-[#5a2a38] max-w-xs">Pastelería y bocaditos para tus celebraciones, con pedidos a domicilio.</p>
+  <a href="https://wa.me/593986676137?text=Hola%20El%20Saloncito%20Alborada%2C%20quiero%20hacer%20un%20pedido" class="btn relative inline-flex items-center gap-2 mt-7 bg-[var(--rose)] text-white font-bold px-8 py-4 rounded-full">Pedir por WhatsApp <span>→</span></a>
+
+  <div class="relative mt-12 h-80">
+    <img src="assets/1.jpg" alt="Torta de chocolate" class="float absolute left-0 top-0 w-[62%] h-72 object-cover rounded-[2.2rem] shadow-2xl" style="--r:-3deg">
+    <img src="assets/2.jpg" alt="Torta" class="float2 absolute right-0 top-10 w-[46%] h-56 object-cover rounded-[2rem] shadow-2xl border-4 border-white" style="--r:4deg">
+    <div class="spin absolute right-3 -bottom-2 w-24 h-24 rounded-full bg-[var(--wine)] text-white flex items-center justify-center text-[10px] font-bold text-center leading-tight p-3">PEDIDOS<br>A DOMICILIO</div>
   </div>
+  <svg class="wave absolute bottom-0 left-0" viewBox="0 0 400 46" preserveAspectRatio="none"><path d="M0 46V20c50 24 100 24 150 0s100-24 150 0 70 16 100 6v20z" fill="#fff6f0"/></svg>
 </header>
 
-<!-- Productos -->
-<section class="px-6 py-10">
-  <h2 class="fr text-2xl font-extrabold text-[#7a1f35]">Qué ofrecemos</h2>
-  <div class="mt-5 space-y-3">
-    <div class="bg-white rounded-3xl p-5 shadow-sm border border-[#ffd9d9]">
-      <p class="fr text-xl font-semibold text-[#d9486a]">Tortas</p>
-      <p class="text-sm mt-1 text-[#6b4444]">Para cumpleaños, reuniones y ocasiones especiales.</p>
+<!-- CINTA -->
+<div class="bg-[var(--wine)] text-white py-3 overflow-hidden">
+  <div class="marquee fr italic text-2xl whitespace-nowrap">
+    <span class="px-3">Tortas ✿ Bocaditos ✿ Pedidos a domicilio ✿ Para celebrar ✿ Tortas ✿ Bocaditos ✿ Pedidos a domicilio ✿ Para celebrar ✿</span>
+    <span class="px-3">Tortas ✿ Bocaditos ✿ Pedidos a domicilio ✿ Para celebrar ✿ Tortas ✿ Bocaditos ✿ Pedidos a domicilio ✿ Para celebrar ✿</span>
+  </div>
+</div>
+
+<!-- PRODUCTOS -->
+<section class="px-6 pt-16 pb-12">
+  <h2 class="fr font-black text-4xl text-[var(--wine)] rv">Dulce para<br><span class="italic text-[var(--rose)]">cada ocasión</span></h2>
+  <div class="mt-8 space-y-5">
+    <div class="card rv relative overflow-hidden rounded-[2rem] h-64 text-white">
+      <img src="assets/6.jpg" alt="Tortas" class="absolute inset-0 w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-[var(--wine)] via-[var(--wine)]/30 to-transparent"></div>
+      <div class="absolute bottom-0 p-6"><p class="fr font-black text-3xl">Tortas</p><p class="text-sm text-white/90">Para cumpleaños, reuniones y ocasiones especiales.</p></div>
     </div>
-    <div class="bg-white rounded-3xl p-5 shadow-sm border border-[#ffd9d9]">
-      <p class="fr text-xl font-semibold text-[#d9486a]">Bocaditos</p>
-      <p class="text-sm mt-1 text-[#6b4444]">Dulces y salados para compartir.</p>
+    <div class="card rv relative overflow-hidden rounded-[2rem] h-64 text-white">
+      <img src="assets/3.jpg" alt="Bocaditos" class="absolute inset-0 w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-[var(--wine)] via-[var(--wine)]/30 to-transparent"></div>
+      <div class="absolute bottom-0 p-6"><p class="fr font-black text-3xl">Bocaditos</p><p class="text-sm text-white/90">Dulces y salados para compartir.</p></div>
     </div>
-    <div class="bg-white rounded-3xl p-5 shadow-sm border border-[#ffd9d9]">
-      <p class="fr text-xl font-semibold text-[#d9486a]">Pedidos a domicilio</p>
-      <p class="text-sm mt-1 text-[#6b4444]">Escríbenos por WhatsApp para conocer el menú y los precios.</p>
+    <div class="card rv rounded-[2rem] bg-[var(--rose)] text-white p-7">
+      <p class="fr font-black text-3xl">Pedidos a domicilio</p>
+      <p class="mt-1 text-white/90">Escríbenos por WhatsApp para conocer el menú y los precios.</p>
     </div>
   </div>
 </section>
 
-<!-- Cómo pedir -->
-<section class="px-6 pb-10">
-  <h2 class="fr text-2xl font-extrabold text-[#7a1f35]">Cómo pedir</h2>
-  <ol class="mt-5 space-y-3 text-sm">
-    <li class="flex gap-3 items-center"><span class="w-8 h-8 rounded-full bg-[#d9486a] text-white font-bold flex items-center justify-center shrink-0">1</span>Escríbenos por WhatsApp</li>
-    <li class="flex gap-3 items-center"><span class="w-8 h-8 rounded-full bg-[#d9486a] text-white font-bold flex items-center justify-center shrink-0">2</span>Cuéntanos qué necesitas y para cuándo</li>
-    <li class="flex gap-3 items-center"><span class="w-8 h-8 rounded-full bg-[#d9486a] text-white font-bold flex items-center justify-center shrink-0">3</span>Coordinamos la entrega</li>
-  </ol>
+<!-- GALERÍA -->
+<section class="px-6 pb-14">
+  <div class="grid grid-cols-2 gap-3">
+    <img src="assets/4.jpg" alt="" class="rv h-44 w-full object-cover rounded-[1.6rem]">
+    <img src="assets/5.jpg" alt="" class="rv h-44 w-full object-cover rounded-[1.6rem]">
+    <div class="rv col-span-2 h-24 rounded-[1.6rem] border-2 border-dashed border-[var(--rose)]/50 flex items-center justify-center text-sm text-[var(--rose)]">Aquí van tus fotos</div>
+  </div>
 </section>
 
-<!-- Ubicación -->
-<section class="px-6 pb-10">
-  <h2 class="fr text-2xl font-extrabold text-[#7a1f35]">Ubicación</h2>
-  <p class="mt-3 text-sm text-[#6b4444]">Ciudadela Alborada, Guayaquil. Escríbenos para confirmar dirección y horarios.</p>
-  <iframe class="mt-4 w-full h-52 rounded-3xl border-0" loading="lazy" src="https://www.google.com/maps?q=El+Saloncito+Alborada+Guayaquil&output=embed" title="Mapa"></iframe>
+<!-- CÓMO PEDIR -->
+<section class="bg-[var(--blush)] px-6 py-14">
+  <h2 class="fr font-black text-4xl text-[var(--wine)] rv">Pedir es<br><span class="italic text-[var(--rose)]">fácil</span></h2>
+  <div class="mt-8 space-y-4">
+    <div class="rv flex items-center gap-4 bg-white rounded-3xl p-4"><span class="fr font-black text-4xl text-[var(--rose)] w-10 text-center">1</span><p class="font-medium">Escríbenos por WhatsApp</p></div>
+    <div class="rv flex items-center gap-4 bg-white rounded-3xl p-4"><span class="fr font-black text-4xl text-[var(--rose)] w-10 text-center">2</span><p class="font-medium">Cuéntanos qué necesitas y para cuándo</p></div>
+    <div class="rv flex items-center gap-4 bg-white rounded-3xl p-4"><span class="fr font-black text-4xl text-[var(--rose)] w-10 text-center">3</span><p class="font-medium">Coordinamos la entrega</p></div>
+  </div>
 </section>
 
-<footer class="px-6 pb-10 text-center">
-  <a href="https://www.instagram.com/elsaloncitoalborada/" class="inline-block bg-[#ffd9d9] text-[#b3334a] font-bold rounded-full px-5 py-2.5 text-sm">@elsaloncitoalborada</a>
-  <p class="mt-5 text-xs text-[#a08080]">© El Saloncito Alborada · Guayaquil</p>
-</footer>
+<!-- UBICACIÓN -->
+<section class="px-6 py-14">
+  <h2 class="fr font-black text-4xl text-[var(--wine)] rv">Estamos en<br><span class="italic text-[var(--rose)]">Alborada</span></h2>
+  <p class="mt-3 text-[#6b4444] rv">Ciudadela Alborada, Guayaquil. Escríbenos para confirmar dirección y horarios.</p>
+  <iframe class="rv mt-5 w-full h-52 rounded-[2rem] border-0" loading="lazy" src="https://www.google.com/maps?q=El+Saloncito+Alborada+Guayaquil&output=embed" title="Mapa"></iframe>
+</section>
+
+<!-- CTA FINAL -->
+<section class="px-6 py-16 text-center text-white" style="background:linear-gradient(160deg,var(--rose),var(--wine))">
+  <h2 class="fr font-black text-5xl leading-[.95] rv">¿Qué vamos<br>a <span class="italic">celebrar</span>?</h2>
+  <a href="https://wa.me/593986676137?text=Hola%20El%20Saloncito%20Alborada%2C%20quiero%20hacer%20un%20pedido" class="btn inline-flex items-center gap-2 mt-8 bg-white text-[var(--wine)] font-bold px-8 py-4 rounded-full">Hacer mi pedido <span>→</span></a>
+  <p class="mt-6"><a href="https://www.instagram.com/elsaloncitoalborada/" class="underline font-bold">@elsaloncitoalborada</a></p>
+</section>
+<footer class="px-6 py-6 text-center text-xs text-[#a08080]">© El Saloncito Alborada · Guayaquil</footer>
 
 <!-- Franja de propuesta -->
 <div class="fixed bottom-0 inset-x-0 z-50 bg-white text-zinc-900 px-3 py-2 flex items-center gap-3 shadow-[0_-4px_20px_rgba(0,0,0,.2)]" style="font-family:system-ui,sans-serif">
   <p class="text-[11px] leading-tight flex-1">Propuesta de diseño para <b>El Saloncito Alborada</b> · No es el sitio oficial · Hecha por Anthony</p>
-  <a href="https://wa.me/593981943947?text=Hola%20Anthony%2C%20vi%20la%20propuesta%20para%20El%20Saloncito%20Alborada" class="shrink-0 bg-[#d9486a] text-white text-xs font-bold rounded-full px-4 py-2">¿Te gusta? Escríbeme</a>
+  <a href="https://wa.me/593981943947?text=Hola%20Anthony%2C%20vi%20la%20propuesta%20para%20El%20Saloncito%20Alborada" class="shrink-0 bg-[#e0456b] text-white text-xs font-bold rounded-full px-4 py-2">¿Te gusta? Escríbeme</a>
 </div>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.rv').forEach(el=>location.search.includes('shot')?el.classList.add('in'):io.observe(el));
+</script>
 </body>
 </html>
