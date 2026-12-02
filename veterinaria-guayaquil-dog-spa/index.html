@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Veterinaria Guayaquil · Dog Spa · Urdenor 1 y La Joya</title>
+<meta name="description" content="Propuesta de diseño web para Veterinaria Guayaquil (Dog Spa).">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propuesta de página web para Veterinaria Guayaquil">
+<meta property="og:description" content="Así podría verse la página de Veterinaria Guayaquil. Propuesta de diseño, no es el sitio oficial.">
+<meta property="og:image" content="https://anthony-1606.github.io/demos/veterinaria-guayaquil-dog-spa/preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{--blue:#0b3fa8;--sun:#ffc928;--sky:#e8f0ff}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:'Nunito',sans-serif;background:#fffdf5;color:#14284f;padding-bottom:72px;overflow-x:hidden}
+  .bal{font-family:'Baloo 2',cursive}
+  .rv{opacity:0;transform:translateY(30px) rotate(-1deg);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+  .hero-img{animation:zoom 14s ease-out forwards}@keyframes zoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+  .marquee{display:flex;width:max-content;animation:slide 22s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+  .paw{position:absolute;opacity:.18;animation:bob 4s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-10px) rotate(var(--r))}}
+  .btn{box-shadow:0 10px 0 -2px #c99600;transition:transform .15s,box-shadow .15s}.btn:active{transform:translateY(6px);box-shadow:0 4px 0 -2px #c99600}
+  .card{transition:transform .25s}.card:active{transform:scale(.97) rotate(-.8deg)}
+  @media (prefers-reduced-motion:reduce){.hero-img,.marquee,.paw{animation:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="relative bg-[var(--blue)] text-white overflow-hidden">
+  <span class="paw text-6xl top-8 right-6" style="--r:15deg">🐾</span>
+  <span class="paw text-5xl top-72 left-4" style="--r:-20deg;animation-delay:1s">🐾</span>
+  <div class="relative px-6 pt-10 pb-0">
+    <p class="inline-block bg-[var(--sun)] text-[var(--blue)] text-xs font-extrabold rounded-full px-4 py-1.5">Urdenor 1 · La Joya · Guayaquil</p>
+    <h1 class="bal font-extrabold text-[3.4rem] leading-[.95] mt-5">Veterinaria<br><span class="text-[var(--sun)]">Guayaquil</span></h1>
+    <p class="mt-4 text-lg text-blue-100 max-w-xs">Atención veterinaria y peluquería canina para el cuidado de tu mascota.</p>
+    <a href="https://wa.me/593962789936?text=Hola%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota" class="btn inline-flex items-center gap-2 mt-7 bg-[var(--sun)] text-[var(--blue)] bal font-bold text-lg px-8 py-3 rounded-full">Agendar por WhatsApp →</a>
+    <div class="relative mt-10 h-72 mx-[-1.5rem] overflow-hidden" style="border-radius:50% 50% 0 0 / 38% 38% 0 0">
+      <img src="assets/1.jpg" alt="Perro feliz" class="hero-img w-full h-full object-cover">
+    </div>
+  </div>
+</header>
+
+<!-- CINTA -->
+<div class="bg-[var(--sun)] text-[var(--blue)] py-2.5 overflow-hidden">
+  <div class="marquee bal font-bold text-xl whitespace-nowrap">
+    <span class="px-4">Atención veterinaria 🐾 Peluquería canina 🐾 Productos 🐾 Perros y gatos 🐾 Atención veterinaria 🐾 Peluquería canina 🐾 Productos 🐾</span>
+    <span class="px-4">Atención veterinaria 🐾 Peluquería canina 🐾 Productos 🐾 Perros y gatos 🐾 Atención veterinaria 🐾 Peluquería canina 🐾 Productos 🐾</span>
+  </div>
+</div>
+
+<!-- SERVICIOS -->
+<section class="px-6 pt-14 pb-10">
+  <h2 class="bal font-extrabold text-4xl text-[var(--blue)] rv">Todo para<br><span class="text-[#e59a00]">su bienestar</span></h2>
+  <div class="mt-8 space-y-4">
+    <div class="card rv flex items-center gap-4 bg-white border-2 border-[var(--blue)] rounded-3xl p-5"><span class="text-4xl">🩺</span><div><p class="bal font-bold text-2xl leading-none">Atención veterinaria</p><p class="text-sm mt-1 text-[#4a5d85]">Cuidado de la salud de tu mascota.</p></div></div>
+    <div class="card rv flex items-center gap-4 bg-white border-2 border-[var(--blue)] rounded-3xl p-5"><span class="text-4xl">🛁</span><div><p class="bal font-bold text-2xl leading-none">Peluquería canina</p><p class="text-sm mt-1 text-[#4a5d85]">Baño y corte para perros.</p></div></div>
+    <div class="card rv flex items-center gap-4 bg-[var(--blue)] text-white rounded-3xl p-5"><span class="text-4xl">🦴</span><div><p class="bal font-bold text-2xl leading-none">Productos</p><p class="text-sm mt-1 text-blue-100">Escríbenos para conocer precios y disponibilidad.</p></div></div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="px-6 pb-12">
+  <div class="grid grid-cols-2 gap-3">
+    <img src="assets/2.jpg" alt="Perro" class="rv h-52 w-full object-cover rounded-[2rem]">
+    <img src="assets/3.jpg" alt="Gato" class="rv h-52 w-full object-cover rounded-[2rem]">
+    <div class="rv col-span-2 h-24 rounded-[2rem] border-2 border-dashed border-[var(--blue)]/40 flex items-center justify-center text-sm text-[var(--blue)] font-bold">Aquí van tus fotos</div>
+  </div>
+</section>
+
+<!-- SEDES -->
+<section class="bg-[var(--sky)] px-6 py-14">
+  <h2 class="bal font-extrabold text-4xl text-[var(--blue)] rv">Dos sedes,<br><span class="text-[#e59a00]">un solo cariño</span></h2>
+  <div class="mt-8 space-y-4">
+    <div class="rv bg-white rounded-3xl p-5 shadow-sm"><p class="bal font-bold text-2xl text-[var(--blue)]">📍 Urdenor 1</p><p class="mt-1">Mz 129 · Villa 3-4</p></div>
+    <div class="rv bg-white rounded-3xl p-5 shadow-sm"><p class="bal font-bold text-2xl text-[var(--blue)]">📍 La Joya</p><p class="mt-1">Plaza Sevilla · C1</p></div>
+  </div>
+  <p class="mt-4 text-sm text-[#4a5d85] rv">Escríbenos para confirmar horarios de atención.</p>
+  <iframe class="rv mt-5 w-full h-52 rounded-3xl border-0" loading="lazy" src="https://www.google.com/maps?q=Urdenor+1+Guayaquil+veterinaria&output=embed" title="Mapa"></iframe>
+</section>
+
+<!-- CTA -->
+<section class="bg-[var(--blue)] text-white px-6 py-16 text-center relative overflow-hidden">
+  <span class="paw text-7xl -right-2 top-4" style="--r:20deg">🐾</span>
+  <h2 class="bal font-extrabold text-5xl leading-[.95] rv">¿Cuándo<br>vemos a tu<br><span class="text-[var(--sun)]">peludo</span>?</h2>
+  <a href="https://wa.me/593962789936?text=Hola%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota" class="btn inline-flex items-center gap-2 mt-8 bg-[var(--sun)] text-[var(--blue)] bal font-bold text-lg px-8 py-3 rounded-full">Escríbenos ahora →</a>
+  <p class="mt-6"><a href="https://www.instagram.com/dogspa_canino/" class="underline font-bold">@dogspa_canino</a></p>
+</section>
+<footer class="px-6 py-6 text-center text-xs text-[#7787a8]">© Veterinaria Guayaquil · Dog Spa</footer>
+
+<!-- Franja de propuesta -->
+<div class="fixed bottom-0 inset-x-0 z-50 bg-white text-zinc-900 px-3 py-2 flex items-center gap-3 shadow-[0_-4px_20px_rgba(0,0,0,.25)]" style="font-family:system-ui,sans-serif">
+  <p class="text-[11px] leading-tight flex-1">Propuesta de diseño para <b>Veterinaria Guayaquil</b> · No es el sitio oficial · Hecha por Anthony</p>
+  <a href="https://wa.me/593981943947?text=Hola%20Anthony%2C%20vi%20la%20propuesta%20para%20Veterinaria%20Guayaquil" class="shrink-0 bg-[#0b3fa8] text-white text-xs font-bold rounded-full px-4 py-2">¿Te gusta? Escríbeme</a>
+</div>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.rv').forEach(el=>location.search.includes('shot')?el.classList.add('in'):io.observe(el));
+</script>
+</body>
+</html>

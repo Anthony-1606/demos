@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Piccoli Pets · Peluquería canina y felina</title>
+<meta name="description" content="Propuesta de diseño web para Piccoli Pets, Guayaquil.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propuesta de página web para Piccoli Pets">
+<meta property="og:description" content="Así podría verse la página de Piccoli Pets. Propuesta de diseño, no es el sitio oficial.">
+<meta property="og:image" content="https://anthony-1606.github.io/demos/piccoli-pets-peluqueria-canina/preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{--vio:#6b3fd4;--lilac:#ece4ff;--peach:#ffb89a;--mint:#bff0e0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:'Fredoka',sans-serif;background:#fbf8ff;color:#2b1a57;padding-bottom:72px;overflow-x:hidden}
+  .rv{opacity:0;transform:scale(.92) translateY(24px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,1.4,.4,1)}.rv.in{opacity:1;transform:none}
+  .float{animation:float 5s ease-in-out infinite}.float2{animation:float 6.5s ease-in-out infinite reverse}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-12px) rotate(var(--r,0deg))}}
+  .spin{animation:spin 16s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+  .marquee{display:flex;width:max-content;animation:slide 22s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+  .btn{box-shadow:0 12px 28px -8px rgba(107,63,212,.7);animation:wob 3s ease-in-out infinite}@keyframes wob{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+  .card{transition:transform .25s}.card:active{transform:scale(.96) rotate(1deg)}
+  @media (prefers-reduced-motion:reduce){.float,.float2,.spin,.marquee,.btn{animation:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="relative px-6 pt-10 pb-24 overflow-hidden" style="background:linear-gradient(170deg,#ece4ff,#d9ccff 60%,#ffd9c7)">
+  <div class="absolute -top-12 -left-10 w-44 h-44 rounded-full bg-white/50"></div>
+  <div class="absolute top-96 -right-16 w-48 h-48 rounded-full bg-[var(--peach)]/40"></div>
+  <p class="relative inline-block bg-[var(--vio)] text-white text-xs font-semibold rounded-full px-4 py-1.5">Guayaquil · Perros y gatos</p>
+  <h1 class="relative font-bold text-[3.6rem] leading-[.95] mt-5 text-[var(--vio)]">Piccoli<br><span class="text-[#ff7a4d]">Pets</span></h1>
+  <p class="relative mt-4 text-xl text-[#4a3590] max-w-xs">Peluquería canina y felina, más accesorios para tu mascota.</p>
+  <a href="https://wa.me/593979166121?text=Hola%20Piccoli%20Pets%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota" class="btn relative inline-flex items-center gap-2 mt-7 bg-[var(--vio)] text-white font-semibold text-lg px-8 py-4 rounded-full">Agendar por WhatsApp →</a>
+  <div class="relative mt-12 h-80">
+    <img src="assets/1.jpg" alt="Perro en peluquería" class="float absolute left-0 top-0 w-[62%] h-72 object-cover rounded-[2.4rem] shadow-2xl" style="--r:-3deg">
+    <img src="assets/2.jpg" alt="Bulldog francés" class="float2 absolute right-0 top-10 w-[46%] h-56 object-cover rounded-[2rem] shadow-2xl border-4 border-white" style="--r:4deg">
+    <div class="spin absolute right-3 -bottom-2 w-24 h-24 rounded-full bg-[#ff7a4d] text-white flex items-center justify-center text-[11px] font-semibold text-center leading-tight p-3">PERROS<br>&amp; GATOS</div>
+  </div>
+</header>
+
+<!-- CINTA -->
+<div class="bg-[var(--vio)] text-white py-2.5 overflow-hidden">
+  <div class="marquee font-semibold text-xl whitespace-nowrap">
+    <span class="px-4">Peluquería canina ✿ Peluquería felina ✿ Accesorios ✿ Para consentirlos ✿ Peluquería canina ✿ Peluquería felina ✿ Accesorios ✿</span>
+    <span class="px-4">Peluquería canina ✿ Peluquería felina ✿ Accesorios ✿ Para consentirlos ✿ Peluquería canina ✿ Peluquería felina ✿ Accesorios ✿</span>
+  </div>
+</div>
+
+<!-- SERVICIOS -->
+<section class="px-6 pt-14 pb-10">
+  <h2 class="font-bold text-4xl text-[var(--vio)] rv">Mimos para<br><span class="text-[#ff7a4d]">cada peludo</span></h2>
+  <div class="mt-8 space-y-4">
+    <div class="card rv flex items-center gap-4 bg-white rounded-[2rem] p-5 shadow-sm"><span class="text-4xl">🐶</span><div><p class="font-bold text-2xl leading-none">Peluquería canina</p><p class="text-sm mt-1 text-[#6a5aa0]">Baño y corte para perros.</p></div></div>
+    <div class="card rv flex items-center gap-4 bg-white rounded-[2rem] p-5 shadow-sm"><span class="text-4xl">🐱</span><div><p class="font-bold text-2xl leading-none">Peluquería felina</p><p class="text-sm mt-1 text-[#6a5aa0]">Cuidado y arreglo para gatos.</p></div></div>
+    <div class="card rv flex items-center gap-4 bg-[#ff7a4d] text-white rounded-[2rem] p-5"><span class="text-4xl">🧶</span><div><p class="font-bold text-2xl leading-none">Accesorios</p><p class="text-sm mt-1 text-white/90">Escríbenos para ver qué tenemos.</p></div></div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="px-6 pb-12">
+  <div class="grid grid-cols-2 gap-3">
+    <img src="assets/3.jpg" alt="Perros corriendo" class="rv h-52 w-full object-cover rounded-[2rem]">
+    <img src="assets/4.jpg" alt="Perro y gato" class="rv h-52 w-full object-cover rounded-[2rem]">
+    <div class="rv col-span-2 h-24 rounded-[2rem] border-2 border-dashed border-[var(--vio)]/40 flex items-center justify-center text-sm text-[var(--vio)] font-medium">Aquí van tus fotos de antes y después</div>
+  </div>
+</section>
+
+<!-- CÓMO AGENDAR -->
+<section class="bg-[var(--lilac)] px-6 py-14">
+  <h2 class="font-bold text-4xl text-[var(--vio)] rv">Agendar es<br><span class="text-[#ff7a4d]">fácil</span></h2>
+  <div class="mt-8 space-y-4">
+    <div class="rv flex items-center gap-4 bg-white rounded-3xl p-4"><span class="font-bold text-4xl text-[var(--vio)] w-10 text-center">1</span><p class="font-medium">Escríbenos por WhatsApp</p></div>
+    <div class="rv flex items-center gap-4 bg-white rounded-3xl p-4"><span class="font-bold text-4xl text-[var(--vio)] w-10 text-center">2</span><p class="font-medium">Cuéntanos de tu mascota</p></div>
+    <div class="rv flex items-center gap-4 bg-white rounded-3xl p-4"><span class="font-bold text-4xl text-[var(--vio)] w-10 text-center">3</span><p class="font-medium">Reserva su horario</p></div>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section class="px-6 py-14">
+  <h2 class="font-bold text-4xl text-[var(--vio)] rv">Estamos en<br><span class="text-[#ff7a4d]">Guayaquil</span></h2>
+  <p class="mt-3 text-[#6a5aa0] rv">Escríbenos por WhatsApp para confirmar la dirección y los horarios de atención.</p>
+</section>
+
+<!-- CTA -->
+<section class="px-6 py-16 text-center text-white" style="background:linear-gradient(160deg,#8a5cf0,#5a2fc0)">
+  <h2 class="font-bold text-5xl leading-[.95] rv">¿Listo para<br>consentirlo?</h2>
+  <a href="https://wa.me/593979166121?text=Hola%20Piccoli%20Pets%2C%20quiero%20agendar%20una%20cita%20para%20mi%20mascota" class="btn inline-flex items-center gap-2 mt-8 bg-white text-[var(--vio)] font-semibold text-lg px-8 py-4 rounded-full">Escríbenos ahora →</a>
+  <p class="mt-6"><a href="https://www.instagram.com/piccoli.pets/" class="underline font-semibold">@piccoli.pets</a></p>
+</section>
+<footer class="px-6 py-6 text-center text-xs text-[#8a7bb8]">© Piccoli Pets · Guayaquil</footer>
+
+<!-- Franja de propuesta -->
+<div class="fixed bottom-0 inset-x-0 z-50 bg-white text-zinc-900 px-3 py-2 flex items-center gap-3 shadow-[0_-4px_20px_rgba(0,0,0,.2)]" style="font-family:system-ui,sans-serif">
+  <p class="text-[11px] leading-tight flex-1">Propuesta de diseño para <b>Piccoli Pets</b> · No es el sitio oficial · Hecha por Anthony</p>
+  <a href="https://wa.me/593981943947?text=Hola%20Anthony%2C%20vi%20la%20propuesta%20para%20Piccoli%20Pets" class="shrink-0 bg-[#6b3fd4] text-white text-xs font-bold rounded-full px-4 py-2">¿Te gusta? Escríbeme</a>
+</div>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.rv').forEach(el=>location.search.includes('shot')?el.classList.add('in'):io.observe(el));
+</script>
+</body>
+</html>

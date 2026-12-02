@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Live Dental · Odontología estética e integral</title>
+<meta name="description" content="Propuesta de diseño web para Live Dental, Guayaquil.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propuesta de página web para Live Dental">
+<meta property="og:description" content="Así podría verse la página de Live Dental. Propuesta de diseño, no es el sitio oficial.">
+<meta property="og:image" content="https://anthony-1606.github.io/demos/live-dental-guayacanes/preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{--teal:#0fb5a8;--deep:#06403f;--mint:#e4f8f5}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:'Outfit',sans-serif;background:#fff;color:#12312f;padding-bottom:72px;overflow-x:hidden}
+  .rv{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+  .float{animation:float 5s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .blob{border-radius:62% 38% 55% 45% / 48% 58% 42% 52%;animation:morph 9s ease-in-out infinite}
+  @keyframes morph{0%,100%{border-radius:62% 38% 55% 45% / 48% 58% 42% 52%}50%{border-radius:40% 60% 42% 58% / 58% 42% 58% 42%}}
+  .btn{box-shadow:0 12px 30px -8px rgba(15,181,168,.75);animation:wob 3s ease-in-out infinite}@keyframes wob{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  .spark{animation:tw 2.4s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.2)}}
+  .card{transition:transform .25s}.card:active{transform:scale(.97)}
+  @media (prefers-reduced-motion:reduce){.float,.blob,.btn,.spark{animation:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="relative px-6 pt-10 pb-20 overflow-hidden" style="background:linear-gradient(165deg,#e4f8f5,#c8f1ec 55%,#a9e8e0)">
+  <span class="spark absolute top-16 right-10 text-3xl text-[var(--teal)]">✦</span>
+  <span class="spark absolute top-80 left-6 text-xl text-[var(--teal)]" style="animation-delay:.8s">✦</span>
+  <p class="inline-block bg-[var(--deep)] text-white text-xs font-semibold rounded-full px-4 py-1.5">Guayacanes · Sauces 6 · Guayaquil</p>
+  <h1 class="font-extrabold text-[3.3rem] leading-[.98] mt-5 text-[var(--deep)]">Sonríe con<br><span class="text-[var(--teal)]">confianza</span></h1>
+  <p class="mt-4 text-lg text-[#1f5754] max-w-xs"><b>Live Dental</b> · Odontología estética e integral.</p>
+  <a href="https://wa.me/593999595789?text=Hola%20Live%20Dental%2C%20quiero%20agendar%20una%20cita" class="btn inline-flex items-center gap-2 mt-7 bg-[var(--teal)] text-white font-semibold px-8 py-4 rounded-full">Agendar por WhatsApp <span>→</span></a>
+  <div class="relative mt-10 h-72">
+    <div class="blob float absolute right-0 top-0 w-[88%] h-72 overflow-hidden shadow-2xl"><img src="assets/1.jpg" alt="Consultorio dental" class="w-full h-full object-cover"></div>
+    <div class="float absolute left-0 bottom-0 bg-white rounded-2xl shadow-xl px-4 py-3 text-sm font-semibold text-[var(--deep)]" style="animation-delay:1s">🦷 Odontología estética</div>
+  </div>
+</header>
+
+<!-- SERVICIOS -->
+<section class="px-6 pt-14 pb-12">
+  <p class="text-xs tracking-[.25em] uppercase font-semibold text-[var(--teal)] rv">Tratamientos</p>
+  <h2 class="font-extrabold text-4xl text-[var(--deep)] mt-2 rv">Cuidamos<br>tu sonrisa</h2>
+  <div class="mt-8 space-y-4">
+    <div class="card rv flex items-center gap-4 bg-[var(--mint)] rounded-3xl p-5"><span class="text-4xl">✨</span><div><p class="font-extrabold text-xl">Blanqueamiento</p><p class="text-sm text-[#3c6d6a]">Una sonrisa más luminosa.</p></div></div>
+    <div class="card rv flex items-center gap-4 bg-[var(--mint)] rounded-3xl p-5"><span class="text-4xl">😁</span><div><p class="font-extrabold text-xl">Brackets</p><p class="text-sm text-[#3c6d6a]">Alineación y ortodoncia.</p></div></div>
+    <div class="card rv flex items-center gap-4 bg-[var(--mint)] rounded-3xl p-5"><span class="text-4xl">🩺</span><div><p class="font-extrabold text-xl">Endodoncia</p><p class="text-sm text-[#3c6d6a]">Tratamiento de conductos.</p></div></div>
+    <div class="card rv flex items-center gap-4 bg-[var(--deep)] text-white rounded-3xl p-5"><span class="text-4xl">🦷</span><div><p class="font-extrabold text-xl">Odontología integral</p><p class="text-sm text-white/80">Escríbenos para conocer todos los tratamientos.</p></div></div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="px-6 pb-12">
+  <div class="grid grid-cols-2 gap-3">
+    <img src="assets/2.jpg" alt="Atención dental" class="rv col-span-2 h-56 w-full object-cover rounded-[2rem]">
+    <img src="assets/3.jpg" alt="Consultorio" class="rv h-44 w-full object-cover rounded-[1.6rem]">
+    <img src="assets/4.jpg" alt="Ortodoncia" class="rv h-44 w-full object-cover rounded-[1.6rem]">
+    <div class="rv col-span-2 h-24 rounded-[1.6rem] border-2 border-dashed border-[var(--teal)]/50 flex items-center justify-center text-sm text-[var(--teal)] font-medium">Aquí van tus fotos del consultorio</div>
+  </div>
+</section>
+
+<!-- PASOS -->
+<section class="bg-[var(--mint)] px-6 py-14">
+  <h2 class="font-extrabold text-4xl text-[var(--deep)] rv">Tu cita en<br><span class="text-[var(--teal)]">3 pasos</span></h2>
+  <div class="mt-8 space-y-4">
+    <div class="rv flex items-center gap-4 bg-white rounded-3xl p-4"><span class="font-extrabold text-4xl text-[var(--teal)] w-10 text-center">1</span><p class="font-medium">Escríbenos por WhatsApp</p></div>
+    <div class="rv flex items-center gap-4 bg-white rounded-3xl p-4"><span class="font-extrabold text-4xl text-[var(--teal)] w-10 text-center">2</span><p class="font-medium">Cuéntanos qué necesitas</p></div>
+    <div class="rv flex items-center gap-4 bg-white rounded-3xl p-4"><span class="font-extrabold text-4xl text-[var(--teal)] w-10 text-center">3</span><p class="font-medium">Reserva tu horario</p></div>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section class="px-6 py-14">
+  <h2 class="font-extrabold text-4xl text-[var(--deep)] rv">Visítanos en<br><span class="text-[var(--teal)]">Guayacanes</span></h2>
+  <p class="mt-3 text-[#3c6d6a] rv">Guayacanes · Sauces 6, Guayaquil. Escríbenos para confirmar la dirección exacta y los horarios.</p>
+  <iframe class="rv mt-5 w-full h-52 rounded-[2rem] border-0" loading="lazy" src="https://www.google.com/maps?q=Live+Dental+Guayacanes+Sauces+6+Guayaquil&output=embed" title="Mapa"></iframe>
+</section>
+
+<!-- CTA -->
+<section class="px-6 py-16 text-center text-white" style="background:linear-gradient(160deg,var(--teal),var(--deep))">
+  <h2 class="font-extrabold text-4xl leading-tight rv">Tu mejor sonrisa<br>empieza hoy</h2>
+  <a href="https://wa.me/593999595789?text=Hola%20Live%20Dental%2C%20quiero%20agendar%20una%20cita" class="btn inline-flex items-center gap-2 mt-8 bg-white text-[var(--deep)] font-semibold px-8 py-4 rounded-full">Agendar mi cita <span>→</span></a>
+  <p class="mt-6"><a href="https://www.instagram.com/livedentalorthodontics/" class="underline font-semibold">@livedentalorthodontics</a></p>
+</section>
+<footer class="px-6 py-6 text-center text-xs text-[#6a8f8c]">© Live Dental · Guayaquil</footer>
+
+<!-- Franja de propuesta -->
+<div class="fixed bottom-0 inset-x-0 z-50 bg-white text-zinc-900 px-3 py-2 flex items-center gap-3 shadow-[0_-4px_20px_rgba(0,0,0,.2)]">
+  <p class="text-[11px] leading-tight flex-1">Propuesta de diseño para <b>Live Dental</b> · No es el sitio oficial · Hecha por Anthony</p>
+  <a href="https://wa.me/593981943947?text=Hola%20Anthony%2C%20vi%20la%20propuesta%20para%20Live%20Dental" class="shrink-0 bg-[#0fb5a8] text-white text-xs font-bold rounded-full px-4 py-2">¿Te gusta? Escríbeme</a>
+</div>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.rv').forEach(el=>location.search.includes('shot')?el.classList.add('in'):io.observe(el));
+</script>
+</body>
+</html>

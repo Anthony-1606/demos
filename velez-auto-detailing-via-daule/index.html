@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Vélez Auto Detailing · Taller multimarca en Vía Daule</title>
+<meta name="description" content="Propuesta de diseño web para Vélez Auto Detailing, Guayaquil.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propuesta de página web para Vélez Auto Detailing">
+<meta property="og:description" content="Así podría verse la página de Vélez Auto Detailing. Propuesta de diseño, no es el sitio oficial.">
+<meta property="og:image" content="https://anthony-1606.github.io/demos/velez-auto-detailing-via-daule/preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  :root{--or:#ff6a13}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{font-family:'Barlow',sans-serif;background:#0a0a0b;color:#f2f2f2;padding-bottom:72px;overflow-x:hidden}
+  .osw{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+  .or{color:var(--or)} .bg-or{background:var(--or);color:#0a0a0b}
+  .hero-img{animation:zoom 14s ease-out forwards}@keyframes zoom{from{transform:scale(1.15)}to{transform:scale(1)}}
+  .marquee{display:flex;width:max-content;animation:slide 20s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+  .rv{opacity:0;transform:translateX(-30px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+  .cut{clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}
+  .cut2{clip-path:polygon(0 12%,100% 0,100% 100%,0 100%)}
+  .speed{background:repeating-linear-gradient(100deg,transparent 0 22px,rgba(255,106,19,.12) 22px 24px)}
+  .pulse{animation:pulse 2s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,106,19,.65)}70%{box-shadow:0 0 0 18px rgba(255,106,19,0)}100%{box-shadow:0 0 0 0 rgba(255,106,19,0)}}
+  .tile{transition:transform .25s,border-color .25s}.tile:active{transform:scale(.97);border-color:var(--or)}
+  @media (prefers-reduced-motion:reduce){.hero-img,.marquee,.pulse{animation:none}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="relative min-h-[90vh] flex flex-col justify-end overflow-hidden cut">
+  <img src="assets/1.jpg" alt="" class="hero-img absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0b] via-[#0a0a0b]/55 to-black/20"></div>
+  <div class="absolute inset-0 speed"></div>
+  <div class="relative px-6 pb-20 pt-24">
+    <p class="inline-flex items-center gap-2 text-[11px] tracking-[.3em] uppercase or"><span class="w-8 h-px bg-[var(--or)]"></span>Taller multimarca · Guayaquil</p>
+    <h1 class="osw font-bold text-[4.4rem] leading-[.92] mt-4">Vélez<br><span class="or">Auto</span><br>Detailing</h1>
+    <p class="mt-5 text-lg text-zinc-300 max-w-xs">Especializados en <b class="text-white">restauración de pintura</b> y <b class="text-white">detailing vehicular</b>.</p>
+    <a href="https://wa.me/593998923886?text=Hola%20V%C3%A9lez%20Auto%20Detailing%2C%20quiero%20cotizar%20un%20servicio" class="pulse bg-or inline-flex items-center gap-2 mt-7 px-7 py-4 font-bold osw tracking-wider skew-x-[-8deg]"><span class="skew-x-[8deg]">Cotizar por WhatsApp →</span></a>
+  </div>
+</header>
+
+<!-- CINTA -->
+<div class="bg-or overflow-hidden py-2.5 -mt-6 relative z-10">
+  <div class="marquee osw font-bold text-xl whitespace-nowrap">
+    <span class="px-4">Pintura al horno ◆ Recubrimiento cerámico ◆ Micropulido ◆ Limpieza de motor ◆ Limpieza de tapicería ◆ Enderezada ◆ Pintura de aros ◆</span>
+    <span class="px-4">Pintura al horno ◆ Recubrimiento cerámico ◆ Micropulido ◆ Limpieza de motor ◆ Limpieza de tapicería ◆ Enderezada ◆ Pintura de aros ◆</span>
+  </div>
+</div>
+
+<!-- SERVICIOS -->
+<section class="px-6 pt-16 pb-14">
+  <h2 class="osw font-bold text-5xl rv">Lo que<br><span class="or">hacemos</span></h2>
+  <div class="mt-8 grid grid-cols-2 gap-3">
+    <div class="tile rv border border-zinc-800 bg-zinc-900/60 p-4"><span class="osw or text-sm">01</span><p class="osw text-xl leading-tight mt-1">Pintura al horno</p></div>
+    <div class="tile rv border border-zinc-800 bg-zinc-900/60 p-4"><span class="osw or text-sm">02</span><p class="osw text-xl leading-tight mt-1">Recubrimiento cerámico</p></div>
+    <div class="tile rv border border-zinc-800 bg-zinc-900/60 p-4"><span class="osw or text-sm">03</span><p class="osw text-xl leading-tight mt-1">Micropulido</p></div>
+    <div class="tile rv border border-zinc-800 bg-zinc-900/60 p-4"><span class="osw or text-sm">04</span><p class="osw text-xl leading-tight mt-1">Limpieza de motor</p></div>
+    <div class="tile rv border border-zinc-800 bg-zinc-900/60 p-4"><span class="osw or text-sm">05</span><p class="osw text-xl leading-tight mt-1">Limpieza de tapicería</p></div>
+    <div class="tile rv border border-zinc-800 bg-zinc-900/60 p-4"><span class="osw or text-sm">06</span><p class="osw text-xl leading-tight mt-1">Enderezada</p></div>
+    <div class="tile rv col-span-2 border border-zinc-800 bg-zinc-900/60 p-4"><span class="osw or text-sm">07</span><p class="osw text-xl leading-tight mt-1">Pintura de aros</p></div>
+  </div>
+  <p class="mt-4 text-sm text-zinc-500 rv">Escríbenos para cotizar tu vehículo.</p>
+</section>
+
+<!-- GALERÍA -->
+<section class="bg-zinc-950 cut2 pt-20 pb-16 px-6">
+  <h2 class="osw font-bold text-5xl rv">Acabado<br><span class="or">de exhibición</span></h2>
+  <div class="mt-8 grid grid-cols-2 gap-3">
+    <img src="assets/2.jpg" alt="Lavado de auto" class="rv col-span-2 h-60 w-full object-cover">
+    <img src="assets/3.jpg" alt="Auto negro" class="rv h-48 w-full object-cover">
+    <img src="assets/4.jpg" alt="Auto en exhibición" class="rv h-48 w-full object-cover">
+    <div class="rv col-span-2 h-28 border border-dashed border-zinc-700 flex items-center justify-center text-sm text-zinc-500">Aquí van tus fotos de trabajos</div>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section class="px-6 py-16">
+  <h2 class="osw font-bold text-5xl rv">Ven al<br><span class="or">taller</span></h2>
+  <div class="rv mt-7 border-l-4 border-[var(--or)] bg-zinc-900/60 p-5">
+    <p class="osw text-2xl">Km 6.5 Vía Daule</p>
+    <p class="text-zinc-400 mt-1">Guayaquil, Ecuador</p>
+    <p class="text-zinc-500 text-sm mt-3">Escríbenos para confirmar horarios y días festivos.</p>
+  </div>
+  <iframe class="rv mt-5 w-full h-56 border-0 grayscale invert-[.9] contrast-90" loading="lazy" src="https://www.google.com/maps?q=V%C3%A9lez+Auto+Detailing+Km+6.5+V%C3%ADa+Daule+Guayaquil&output=embed" title="Mapa"></iframe>
+</section>
+
+<!-- CTA -->
+<section class="bg-or px-6 py-16 text-center">
+  <h2 class="osw font-bold text-5xl leading-[.95] rv">Que tu auto<br>luzca como<br>nuevo</h2>
+  <a href="https://wa.me/593998923886?text=Hola%20V%C3%A9lez%20Auto%20Detailing%2C%20quiero%20cotizar%20un%20servicio" class="inline-block mt-8 bg-[#0a0a0b] text-white px-8 py-4 osw font-bold tracking-wider">Escríbenos ahora →</a>
+  <p class="mt-6 text-sm font-semibold"><a href="https://www.instagram.com/tallervelezautodetailing_ec/" class="underline">@tallervelezautodetailing_ec</a></p>
+</section>
+<footer class="px-6 py-6 text-center text-xs text-zinc-600">© Vélez Auto Detailing · Guayaquil</footer>
+
+<!-- Franja de propuesta -->
+<div class="fixed bottom-0 inset-x-0 z-50 bg-white text-zinc-900 px-3 py-2 flex items-center gap-3 shadow-[0_-4px_20px_rgba(0,0,0,.4)]" style="font-family:system-ui,sans-serif">
+  <p class="text-[11px] leading-tight flex-1">Propuesta de diseño para <b>Vélez Auto Detailing</b> · No es el sitio oficial · Hecha por Anthony</p>
+  <a href="https://wa.me/593981943947?text=Hola%20Anthony%2C%20vi%20la%20propuesta%20para%20V%C3%A9lez%20Auto%20Detailing" class="shrink-0 bg-zinc-900 text-white text-xs font-bold rounded-full px-4 py-2">¿Te gusta? Escríbeme</a>
+</div>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.rv').forEach(el=>location.search.includes('shot')?el.classList.add('in'):io.observe(el));
+</script>
+</body>
+</html>
