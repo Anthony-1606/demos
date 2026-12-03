@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>El Refugio CrossFit · Guayaquil</title>
+<meta name="description" content="Propuesta de diseño web para El Refugio CrossFit.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propuesta de página web para El Refugio CrossFit">
+<meta property="og:description" content="Así podría verse la página de El Refugio CrossFit. Propuesta de diseño, no es el sitio oficial.">
+<meta property="og:image" content="https://anthony-1606.github.io/demos/el-refugio-crossfit-guayaquil/preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root{--bg:#080808;--fg:#f4f4f0;--ac:#ff3131;--ac2:#ff3131;--on:#ffffff;--mut:#a3a3a3;--card:#141414}
+
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{padding-bottom:72px;overflow-x:hidden}
+.ac{color:var(--ac)} .ac2{color:var(--ac2)} .mut{color:var(--mut)}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.hero-img{animation:zoom 14s ease-out forwards}@keyframes zoom{from{transform:scale(1.15)}to{transform:scale(1)}}
+.marquee{display:flex;width:max-content;animation:slide 22s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+.marquee.rev{animation-direction:reverse;animation-duration:30s}
+.float{animation:float 5s ease-in-out infinite}.float2{animation:float 6.5s ease-in-out infinite reverse}
+@keyframes float{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-12px) rotate(var(--r,0deg))}}
+.spin{animation:spin 16s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 var(--pc,rgba(255,255,255,.35))}70%{box-shadow:0 0 0 18px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.wob{animation:wob 3s ease-in-out infinite}@keyframes wob{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+.shine{background-size:200% 100%;animation:shine 3.5s linear infinite}@keyframes shine{to{background-position:-200% 0}}
+.tap{transition:transform .2s}.tap:active{transform:scale(.97)}
+.stroke{-webkit-text-stroke:2px var(--fg);color:transparent}
+.snap{scroll-snap-type:x mandatory;scrollbar-width:none}.snap>*{scroll-snap-align:center}
+@media (prefers-reduced-motion:reduce){.hero-img,.marquee,.float,.float2,.spin,.pulse,.wob,.shine{animation:none}.rv{opacity:1;transform:none}}
+
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--fg)}
+.disp{font-family:'Bebas Neue',serif}
+
+.srv{border-top:1px solid rgba(255,255,255,.14);transition:background .25s,padding .25s}
+.srv:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.srv:active{background:rgba(255,255,255,.05);padding-left:10px}
+
+</style>
+</head>
+<body>
+
+<header class="relative min-h-[90vh] flex flex-col justify-end overflow-hidden">
+  <img src="assets/1.jpg" alt="" class="hero-img absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0" style="background:linear-gradient(to top,var(--bg),rgba(0,0,0,.55) 55%,rgba(0,0,0,.2))"></div>
+  <div class="relative px-6 pb-12 pt-24">
+    <p class="inline-flex items-center gap-2 text-[11px] tracking-[.3em] uppercase" style="color:var(--fg)"><span class="w-8 h-px" style="background:var(--ac)"></span>CrossFit · Guayaquil</p>
+    <h1 class="disp leading-[.9] mt-4 uppercase" style="font-size:6rem">El<br><span class="ac">Refugio</span><br>CrossFit</h1>
+    <p class="mt-5 text-lg text-zinc-300 max-w-xs">Entrena en comunidad. Escríbenos y conoce tu primera clase.</p>
+    <a href="https://wa.me/593984024982?text=Hola%20El%20Refugio%20CrossFit%2C%20quiero%20informaci%C3%B3n%20de%20clases" class="pulse inline-flex items-center gap-2 mt-7 px-7 py-4 rounded-full font-bold" style="background:var(--ac);color:var(--on);--pc:var(--ac)">Escríbenos por WhatsApp →</a>
+  </div>
+</header>
+<div class="overflow-hidden py-3"><div class="overflow-hidden py-3 -rotate-1 scale-105" style="background:var(--ac);color:var(--on)"><div class="marquee disp text-2xl uppercase whitespace-nowrap"><span class="px-4">CrossFit ◆ Entrena fuerte ◆ Comunidad ◆ Supérate ◆ </span><span class="px-4">CrossFit ◆ Entrena fuerte ◆ Comunidad ◆ Supérate ◆ </span></div></div></div>
+<section class="px-6 pt-16 pb-14">
+  <h2 class="disp text-5xl uppercase rv">Entrena<br><span class="ac">con nosotros</span></h2>
+  <div class="mt-8"><div class="srv rv flex items-baseline gap-4 py-5"><span class="ac disp text-xl w-8">01</span><div><span class="disp text-3xl uppercase">CrossFit</span></div></div><div class="srv rv flex items-baseline gap-4 py-5"><span class="ac disp text-xl w-8">02</span><div><span class="disp text-3xl uppercase">Clases y horarios</span><p class="text-sm mut mt-1">Escríbenos para conocerlos.</p></div></div><div class="srv rv flex items-baseline gap-4 py-5"><span class="ac disp text-xl w-8">03</span><div><span class="disp text-3xl uppercase">Planes</span><p class="text-sm mut mt-1">Consulta precios por WhatsApp.</p></div></div></div>
+  <p class="mt-5 text-sm mut rv">Escríbenos para conocer clases, horarios y planes.</p>
+</section>
+<section class="pb-16">
+  <div class="px-6 flex items-end justify-between"><h2 class="disp text-5xl uppercase rv">El<br><span class="stroke">box</span></h2><span class="text-xs mut pb-2">desliza →</span></div>
+  <div class="snap mt-8 flex gap-4 overflow-x-auto px-6 pb-2"><img src="assets/2.jpg" alt="" class="shrink-0 w-[72%] h-80 object-cover rounded-3xl"><img src="assets/3.jpg" alt="" class="shrink-0 w-[72%] h-80 object-cover rounded-3xl"><img src="assets/4.jpg" alt="" class="shrink-0 w-[72%] h-80 object-cover rounded-3xl"><div class="shrink-0 w-[72%] h-80 rounded-3xl border border-dashed border-white/25 flex items-center justify-center mut text-sm text-center px-6">Aquí van tus fotos del box</div></div>
+</section>
+<section class="px-6 pb-16">
+  <h2 class="disp text-5xl uppercase rv">Ven a<br><span class="ac">entrenar</span></h2>
+  <div class="mt-8 space-y-4"><div class="rv rounded-3xl p-6 border border-white/10" style="background:var(--card)"><p class="disp text-3xl ac uppercase">Guayaquil</p><p class="mut mt-1">Escríbenos para confirmar dirección y horarios</p></div></div>
+  
+</section>
+<section class="px-6 py-16 text-center" style="background:var(--ac);color:var(--on)">
+  <h2 class="disp text-6xl leading-[.92] uppercase rv">Tu primera clase te espera</h2>
+  <a href="https://wa.me/593984024982?text=Hola%20El%20Refugio%20CrossFit%2C%20quiero%20informaci%C3%B3n%20de%20clases" class="inline-block mt-8 px-8 py-4 rounded-full font-bold" style="background:var(--bg);color:var(--fg)">Escríbenos por WhatsApp →</a>
+  <p class="mt-6 text-sm font-semibold"><a href="https://www.instagram.com/elrefugiocrossfit/" class="underline">@elrefugiocrossfit</a></p>
+</section>
+<footer class="px-6 py-6 text-center text-xs mut">© El Refugio CrossFit</footer>
+
+<!-- Franja de propuesta -->
+<div class="fixed bottom-0 inset-x-0 z-50 bg-white text-zinc-900 px-3 py-2 flex items-center gap-3 shadow-[0_-4px_20px_rgba(0,0,0,.3)]" style="font-family:system-ui,sans-serif">
+  <p class="text-[11px] leading-tight flex-1">Propuesta de diseño para <b>El Refugio CrossFit</b> · No es el sitio oficial · Hecha por Anthony</p>
+  <a href="https://wa.me/593981943947?text=Hola%20Anthony%2C%20vi%20la%20propuesta%20para%20El%20Refugio%20CrossFit" class="shrink-0 text-white text-xs font-bold rounded-full px-4 py-2" style="background:#111">¿Te gusta? Escríbeme</a>
+</div>
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.rv').forEach(el=>location.search.includes('shot')?el.classList.add('in'):io.observe(el));
+</script>
+</body>
+</html>

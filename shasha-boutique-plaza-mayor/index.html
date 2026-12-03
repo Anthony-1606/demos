@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Shasha Boutique · Moda en Plaza Mayor</title>
+<meta name="description" content="Propuesta de diseño web para Shasha Boutique.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Propuesta de página web para Shasha Boutique">
+<meta property="og:description" content="Así podría verse la página de Shasha Boutique. Propuesta de diseño, no es el sitio oficial.">
+<meta property="og:image" content="https://anthony-1606.github.io/demos/shasha-boutique-plaza-mayor/preview.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root{--bg:#fff8f0;--fg:#0f2b3a;--ac:#ff6b5a;--ac2:#19b5a5;--y:#ffd36b;--mut:#4a6572}
+
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{padding-bottom:72px;overflow-x:hidden}
+.ac{color:var(--ac)} .ac2{color:var(--ac2)} .mut{color:var(--mut)}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.hero-img{animation:zoom 14s ease-out forwards}@keyframes zoom{from{transform:scale(1.15)}to{transform:scale(1)}}
+.marquee{display:flex;width:max-content;animation:slide 22s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+.marquee.rev{animation-direction:reverse;animation-duration:30s}
+.float{animation:float 5s ease-in-out infinite}.float2{animation:float 6.5s ease-in-out infinite reverse}
+@keyframes float{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-12px) rotate(var(--r,0deg))}}
+.spin{animation:spin 16s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 var(--pc,rgba(255,255,255,.35))}70%{box-shadow:0 0 0 18px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.wob{animation:wob 3s ease-in-out infinite}@keyframes wob{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+.shine{background-size:200% 100%;animation:shine 3.5s linear infinite}@keyframes shine{to{background-position:-200% 0}}
+.tap{transition:transform .2s}.tap:active{transform:scale(.97)}
+.stroke{-webkit-text-stroke:2px var(--fg);color:transparent}
+.snap{scroll-snap-type:x mandatory;scrollbar-width:none}.snap>*{scroll-snap-align:center}
+@media (prefers-reduced-motion:reduce){.hero-img,.marquee,.float,.float2,.spin,.pulse,.wob,.shine{animation:none}.rv{opacity:1;transform:none}}
+
+body{font-family:'Manrope',sans-serif;background:var(--bg);color:var(--fg)}
+.disp{font-family:'Syne',serif}
+
+.hard{box-shadow:6px 6px 0 var(--fg);transition:transform .15s,box-shadow .15s}.hard:active{transform:translate(5px,5px);box-shadow:1px 1px 0 var(--fg)}
+.sticker{animation:wig 4s ease-in-out infinite}@keyframes wig{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg) scale(1.05)}}
+.shape1{animation:float 6s ease-in-out infinite}.shape2{animation:float 7.5s ease-in-out infinite reverse}
+@media (prefers-reduced-motion:reduce){.sticker,.shape1,.shape2{animation:none}}
+
+</style>
+</head>
+<body>
+
+<header class="relative px-6 pt-12 pb-16 overflow-hidden">
+  <div class="shape1 absolute -top-6 -right-8 w-40 h-40 rounded-full" style="background:var(--ac2);--r:0deg"></div>
+  <div class="shape2 absolute top-72 -left-10 w-36 h-36 rotate-12" style="background:var(--y);--r:12deg"></div>
+  <div class="relative">
+    <p class="inline-block text-xs font-bold rounded-full px-4 py-1.5" style="background:var(--fg);color:var(--bg)">Plaza Mayor · Guayaquil</p>
+    <h1 class="disp leading-[.92] mt-6" style="font-size:3.9rem">Shasha<br><span class="stroke">Boutique</span></h1>
+    <p class="mt-6 text-xl font-medium max-w-xs">Vestidos, enterizos y más. Envíos a nivel nacional.</p>
+    <a href="https://wa.me/593968785723?text=Hola%20Shasha%20Boutique%2C%20quiero%20informaci%C3%B3n" class="hard inline-flex items-center gap-2 mt-8 text-white disp text-sm px-7 py-4 rounded-2xl border-2" style="background:var(--ac);border-color:var(--fg)">PEDIR POR WHATSAPP →</a>
+    <div class="sticker absolute right-0 -bottom-2 w-24 h-24 rounded-full border-2 flex items-center justify-center text-center disp text-[11px] leading-tight text-white p-2" style="background:var(--ac2);border-color:var(--fg)">ENVÍOS A<br>TODO EL PAÍS</div>
+  </div>
+</header>
+<div class="overflow-hidden py-4"><div class="overflow-hidden py-3 -rotate-2 scale-105" style="background:var(--fg);color:var(--bg)"><div class="marquee disp text-xl whitespace-nowrap"><span class="px-4">VESTIDOS ✱ ENTERIZOS ✱ NUEVOS MODELOS ✱ ENVÍOS A NIVEL NACIONAL ✱ </span><span class="px-4">VESTIDOS ✱ ENTERIZOS ✱ NUEVOS MODELOS ✱ ENVÍOS A NIVEL NACIONAL ✱ </span></div></div></div>
+<section class="px-6 pt-12 pb-12">
+  <h2 class="disp text-4xl rv">Moda para<br><span class="ac">cada ocasión</span></h2>
+  <div class="mt-8 grid gap-4"><div class="rv hard tap rounded-3xl p-5 border-2" style="background:var(--ac2);color:#fff;border-color:var(--fg)"><p class="disp text-2xl leading-tight">Vestidos</p><p class="text-sm mt-1" style="opacity:.9">Modelos para el día a día y para ocasiones especiales.</p></div><div class="rv hard tap rounded-3xl p-5 border-2" style="background:var(--ac);color:#fff;border-color:var(--fg)"><p class="disp text-2xl leading-tight">Enterizos</p></div><div class="rv hard tap rounded-3xl p-5 border-2" style="background:var(--y);color:var(--fg);border-color:var(--fg)"><p class="disp text-2xl leading-tight">Nuevos modelos</p><p class="text-sm mt-1" style="opacity:.9">Escríbenos para ver lo último.</p></div><div class="rv hard tap rounded-3xl p-5 border-2" style="background:#fff;color:var(--fg);border-color:var(--fg)"><p class="disp text-2xl leading-tight">Envíos a nivel nacional</p><p class="text-sm mt-1" style="opacity:.9">Te lo enviamos a donde estés.</p></div></div>
+  <p class="mt-5 text-sm rv" style="opacity:.7">Escríbenos para conocer tallas, modelos y precios.</p>
+</section>
+<section class="px-6 pb-12">
+  <h2 class="disp text-4xl rv">Lo nuevo<br><span class="stroke">en la boutique</span></h2>
+  <div class="mt-8 grid grid-cols-2 gap-4"><img src="assets/2.jpg" alt="" class="rv hard aspect-square w-full object-cover rounded-3xl border-2" style="border-color:var(--fg)"><img src="assets/3.jpg" alt="" class="rv hard aspect-square w-full object-cover rounded-3xl border-2" style="border-color:var(--fg)"><img src="assets/4.jpg" alt="" class="rv hard aspect-square w-full object-cover rounded-3xl border-2" style="border-color:var(--fg)"><div class="rv hard aspect-square w-full rounded-3xl border-2 border-dashed flex items-center justify-center text-center p-3 text-sm font-bold" style="border-color:var(--fg)">Aquí van tus fotos de prendas</div></div>
+  
+</section>
+<div class="overflow-hidden py-4"><div class="overflow-hidden py-3 rotate-1 scale-105 text-white" style="background:var(--ac2)"><div class="marquee rev disp text-xl whitespace-nowrap"><span class="px-4">VESTIDOS ✱ ENTERIZOS ✱ NUEVOS MODELOS ✱ ENVÍOS A NIVEL NACIONAL ✱ </span><span class="px-4">VESTIDOS ✱ ENTERIZOS ✱ NUEVOS MODELOS ✱ ENVÍOS A NIVEL NACIONAL ✱ </span></div></div></div>
+<section class="px-6 py-12">
+  <h2 class="disp text-4xl rv">Pide en<br><span class="ac">3 pasos</span></h2>
+  <div class="mt-8 space-y-4"><div class="rv hard flex items-center gap-4 bg-white border-2 rounded-3xl p-5" style="border-color:var(--fg)"><span class="disp text-5xl" style="color:var(--ac2)">1</span><p class="font-bold text-lg leading-tight">Escríbenos por WhatsApp</p></div><div class="rv hard flex items-center gap-4 bg-white border-2 rounded-3xl p-5" style="border-color:var(--fg)"><span class="disp text-5xl" style="color:var(--ac)">2</span><p class="font-bold text-lg leading-tight">Elige tu prenda y talla</p></div><div class="rv hard flex items-center gap-4 bg-white border-2 rounded-3xl p-5" style="border-color:var(--fg)"><span class="disp text-5xl" style="color:var(--ac2)">3</span><p class="font-bold text-lg leading-tight">Coordinamos pago y envío</p></div></div>
+  <div class="mt-8"><p class="mt-2 rv"><b class="disp text-xl">Plaza Mayor</b><br>Local 67 · Guayaquil</p></div>
+  <iframe class="rv mt-6 w-full h-52 rounded-3xl border-2 hard" loading="lazy" src="https://www.google.com/maps?q=Plaza%20Mayor%20Guayaquil&output=embed" title="Mapa"></iframe>
+</section>
+<section class="px-6 py-16 text-center text-white" style="background:var(--ac)">
+  <h2 class="disp text-4xl leading-[.95] rv">Tu próximo look está aquí</h2>
+  <a href="https://wa.me/593968785723?text=Hola%20Shasha%20Boutique%2C%20quiero%20informaci%C3%B3n" class="hard inline-flex items-center gap-2 mt-8 disp text-sm px-7 py-4 rounded-2xl border-2" style="background:var(--y);color:var(--fg);border-color:var(--fg)">PEDIR POR WHATSAPP →</a>
+  <p class="mt-6 text-sm font-bold"><a href="https://www.instagram.com/shashaboutiqueec/" class="underline">@shashaboutiqueec</a></p>
+</section>
+<footer class="px-6 py-6 text-center text-xs" style="opacity:.6">© Shasha Boutique</footer>
+
+<!-- Franja de propuesta -->
+<div class="fixed bottom-0 inset-x-0 z-50 bg-white text-zinc-900 px-3 py-2 flex items-center gap-3 shadow-[0_-4px_20px_rgba(0,0,0,.3)]" style="font-family:system-ui,sans-serif">
+  <p class="text-[11px] leading-tight flex-1">Propuesta de diseño para <b>Shasha Boutique</b> · No es el sitio oficial · Hecha por Anthony</p>
+  <a href="https://wa.me/593981943947?text=Hola%20Anthony%2C%20vi%20la%20propuesta%20para%20Shasha%20Boutique" class="shrink-0 text-white text-xs font-bold rounded-full px-4 py-2" style="background:#ff6b5a">¿Te gusta? Escríbeme</a>
+</div>
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.rv').forEach(el=>location.search.includes('shot')?el.classList.add('in'):io.observe(el));
+</script>
+</body>
+</html>
